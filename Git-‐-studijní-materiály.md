@@ -12,12 +12,12 @@
 - `git config user.email`
 
 ### Nastavení vaší identifikace pro commity na školních počítačích
-- `git config user.name "Anežka Husáková"`
-- `git config user.email "anezka.husakova@tul.cz"`
+- `git config user.name "Jméno Příjmení"`
+- `git config user.email "registrační email do GitHubu"`
 
 ### Nastavení vaší identifikace pro commity na domácích počítačích
-- `git config --global user.name "Anežka Husáková"`
-- `git config --global user.email "anezka.husakova@tul.cz"`
+- `git config --global user.name "Jméno Příjmení"`
+- `git config --global user.email "registrační email do GitHubu"`
 
 ### Zrušení identifikace (pro všechny projekty repa v počítači)
 - `git config --global --unset user.name`
