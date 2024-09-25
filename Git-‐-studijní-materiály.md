@@ -1,1 +1,9 @@
-Welcome to the github-ah-is-2024-sk1 wiki!
+## Základní git příkazy
+- `git clone`
+- `git fetch`
+- `git branch`
+- `git pull`
+- `git push`
+
+##Identifikace pro Git
+
